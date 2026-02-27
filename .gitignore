@@ -1,0 +1,86 @@
+############################################################
+# .NET / Build outputs
+############################################################
+bin/
+obj/
+artifacts/
+publish/
+*.dll
+*.exe
+*.pdb
+*.cache
+*.log
+
+############################################################
+# Visual Studio / Rider / VS Code
+############################################################
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+
+.vscode/
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+############################################################
+# OS junk
+############################################################
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+############################################################
+# NuGet
+############################################################
+*.nupkg
+# packages/
+
+############################################################
+# ASP.NET Core secrets / local configuration
+############################################################
+appsettings.*.json
+!appsettings.json
+!appsettings.Example.json
+
+# User Secrets (local)
+secrets.json
+*.secrets.json
+
+# Environment files
+.env
+.env.*
+
+# Certificates / keys
+*.pfx
+*.snk
+*.key
+*.crt
+
+############################################################
+# Tests / coverage
+############################################################
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+coverage.cobertura.xml
+*.trx
+
+############################################################
+# Logs / runtime generated files
+############################################################
+logs/
+*.tmp
+*.pid
+
+############################################################
+# DB files
+############################################################
+*.db
+*.sqlite
+*.sqlite3
