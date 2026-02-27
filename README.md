@@ -195,9 +195,3 @@ You will be redirected to the original URL.
 - Analytics (click tracking)
 - User-scoped links (multi-tenant design)
 - Deterministic code generation (Base62 encoding of sequence IDs)
-
----
-
-## License
-
-MIT (or specify your license)
